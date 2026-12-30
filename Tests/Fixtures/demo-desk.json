@@ -1,0 +1,297 @@
+{
+  "_comment": "Demo desk with four displays. IDs and serials are synthetic. Two matching monitors deliberately share a serial and differ by their manufacture week.",
+  "displays": [
+    {
+      "id": 1,
+      "name": "Wide 32",
+      "vendorID": 4369,
+      "productID": 4609,
+      "serialNumber": 10,
+      "alphanumericSerial": "DEMO-DISPLAY-01",
+      "weekOfManufacture": 11,
+      "yearOfManufacture": 2021,
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "rotation": 0,
+      "isMain": true,
+      "isBuiltin": false,
+      "edidUUID": "11110112-0000-0000-0B1F-010380462778",
+      "supportsAudio": true,
+      "diagonalInches": 31.5
+    },
+    {
+      "id": 2,
+      "name": "Studio 24",
+      "vendorID": 8738,
+      "productID": 13314,
+      "serialNumber": 20,
+      "alphanumericSerial": "DEMO-DISPLAY-02",
+      "weekOfManufacture": 15,
+      "yearOfManufacture": 2022,
+      "frame": {
+        "x": 1920,
+        "y": 437,
+        "width": 1920,
+        "height": 1080
+      },
+      "rotation": 0,
+      "isMain": false,
+      "isBuiltin": false,
+      "edidUUID": "22220234-0000-0000-0F20-010380341D78",
+      "supportsAudio": true,
+      "diagonalInches": 23.5
+    },
+    {
+      "id": 3,
+      "name": "Studio 24",
+      "vendorID": 8738,
+      "productID": 13314,
+      "serialNumber": 20,
+      "alphanumericSerial": "DEMO-DISPLAY-03",
+      "weekOfManufacture": 28,
+      "yearOfManufacture": 2022,
+      "frame": {
+        "x": 1920,
+        "y": -677,
+        "width": 1920,
+        "height": 1080
+      },
+      "rotation": 180,
+      "isMain": false,
+      "isBuiltin": false,
+      "edidUUID": "22220234-0000-0000-1C20-010380341D78",
+      "supportsAudio": true,
+      "diagonalInches": 23.5
+    },
+    {
+      "id": 4,
+      "name": "Smart TV",
+      "vendorID": 8738,
+      "productID": 22019,
+      "serialNumber": 30,
+      "alphanumericSerial": "DEMO-DISPLAY-04",
+      "weekOfManufacture": 39,
+      "yearOfManufacture": 2024,
+      "frame": {
+        "x": -3008,
+        "y": -278,
+        "width": 3008,
+        "height": 1692
+      },
+      "rotation": 0,
+      "isMain": false,
+      "isBuiltin": false,
+      "edidUUID": "22220356-0000-0000-2722-0103805F3678",
+      "supportsAudio": true,
+      "diagonalInches": 43
+    }
+  ],
+  "devices": [
+    {
+      "id": 40,
+      "uid": "22220234-0000-0000-0F20-010380341D78",
+      "name": "Studio 24",
+      "manufacturer": "Samsung",
+      "transport": "hdmi",
+      "outputChannels": 2,
+      "inputChannels": 0,
+      "sampleRate": 48000,
+      "hasHardwareVolume": false,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 41,
+      "uid": "22220356-0000-0000-2722-0103805F3678",
+      "name": "Smart TV",
+      "manufacturer": "Samsung",
+      "transport": "hdmi",
+      "outputChannels": 6,
+      "inputChannels": 0,
+      "sampleRate": 48000,
+      "hasHardwareVolume": false,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 42,
+      "uid": "AppleUSBAudioEngine:DEMO:USB Headset:DEMO0001:1",
+      "name": "DEMO USB Headset",
+      "manufacturer": "DEMO",
+      "transport": "usb",
+      "outputChannels": 2,
+      "inputChannels": 1,
+      "sampleRate": 48000,
+      "hasHardwareVolume": true,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 43,
+      "uid": "11110112-0000-0000-0B1F-010380462778",
+      "name": "Wide 32",
+      "manufacturer": "Lenovo",
+      "transport": "hdmi",
+      "outputChannels": 2,
+      "inputChannels": 0,
+      "sampleRate": 48000,
+      "hasHardwareVolume": false,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 44,
+      "uid": "22220234-0000-0000-1C20-010380341D78",
+      "name": "Studio 24",
+      "manufacturer": "Samsung",
+      "transport": "hdmi",
+      "outputChannels": 2,
+      "inputChannels": 0,
+      "sampleRate": 48000,
+      "hasHardwareVolume": false,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 45,
+      "uid": "BuiltInSpeakerDevice",
+      "name": "Mac Studio Speakers",
+      "manufacturer": "Apple Inc.",
+      "transport": "builtIn",
+      "outputChannels": 2,
+      "inputChannels": 0,
+      "sampleRate": 48000,
+      "hasHardwareVolume": true,
+      "isAlive": true,
+      "isHidden": false
+    },
+    {
+      "id": 46,
+      "uid": "BlackHole2ch_UID",
+      "name": "BlackHole 2ch",
+      "manufacturer": "Existential Audio Inc.",
+      "transport": "virtual",
+      "outputChannels": 2,
+      "inputChannels": 2,
+      "sampleRate": 48000,
+      "hasHardwareVolume": true,
+      "isAlive": true,
+      "isHidden": false
+    }
+  ],
+  "defaultOutput": "22220234-0000-0000-0F20-010380341D78",
+  "alertDevice": "22220234-0000-0000-0F20-010380341D78",
+  "deviceNames": {
+    "22220234-0000-0000-0F20-010380341D78": "Desk speakers",
+    "22220356-0000-0000-2722-0103805F3678": "Living-room TV",
+    "AppleUSBAudioEngine:DEMO:USB Headset:DEMO0001:1": "DEMO headset",
+    "11110112-0000-0000-0B1F-010380462778": "Lenovo main",
+    "22220234-0000-0000-1C20-010380341D78": "Samsung (upper)",
+    "BuiltInSpeakerDevice": "Mac Studio",
+    "BlackHole2ch_UID": "BlackHole 2ch"
+  },
+  "deviceKinds": {
+    "22220356-0000-0000-2722-0103805F3678": "tv"
+  },
+  "screenNames": {
+    "11110112-0000-0000-0B1F-010380462778": "Lenovo",
+    "22220234-0000-0000-0F20-010380341D78": "Samsung (lower)",
+    "22220234-0000-0000-1C20-010380341D78": "Samsung (upper)",
+    "22220356-0000-0000-2722-0103805F3678": "Living-room TV"
+  },
+  "apps": [
+    {
+      "bundleID": "com.apple.Music",
+      "name": "Music",
+      "pid": 1101,
+      "playing": true,
+      "volume": 0.64,
+      "eq": "bass",
+      "pinned": true,
+      "outputs": [
+        "22220234-0000-0000-0F20-010380341D78"
+      ],
+      "level": 0.8,
+      "windowOnDisplay": 1
+    },
+    {
+      "bundleID": "com.apple.Safari",
+      "name": "YouTube · Safari",
+      "pid": 1102,
+      "playing": true,
+      "volume": 1.4,
+      "eq": "movie",
+      "outputs": [
+        "22220356-0000-0000-2722-0103805F3678"
+      ],
+      "level": 0.6,
+      "windowOnDisplay": 3
+    },
+    {
+      "bundleID": "com.apple.FaceTime",
+      "name": "FaceTime",
+      "pid": 1103,
+      "playing": true,
+      "volume": 0.9,
+      "eq": "voice",
+      "pinned": true,
+      "outputs": [
+        "AppleUSBAudioEngine:DEMO:USB Headset:DEMO0001:1"
+      ],
+      "level": 0.45,
+      "windowOnDisplay": 0
+    },
+    {
+      "bundleID": "net.whatsapp.WhatsApp",
+      "name": "WhatsApp",
+      "pid": 1104,
+      "playing": true,
+      "volume": 0.35,
+      "outputs": [
+        "22220234-0000-0000-0F20-010380341D78"
+      ],
+      "level": 0.2,
+      "windowOnDisplay": 0
+    },
+    {
+      "bundleID": "com.google.Chrome",
+      "name": "Chrome",
+      "pid": 1105,
+      "playing": true,
+      "volume": 0.5,
+      "muted": true,
+      "outputs": [
+        "22220234-0000-0000-0F20-010380341D78"
+      ],
+      "level": 0.0,
+      "windowOnDisplay": 0
+    },
+    {
+      "bundleID": "com.apple.Chess",
+      "name": "Chess",
+      "pid": 1106,
+      "playing": true,
+      "volume": 0.78,
+      "eq": "bass",
+      "outputs": [
+        "22220356-0000-0000-2722-0103805F3678"
+      ],
+      "level": 0.55,
+      "windowOnDisplay": 3
+    }
+  ],
+  "missingAudioCase": [
+    "22220234-0000-0000-0F20-010380341D78"
+  ],
+  "masterVolume": 0.72,
+  "history": [
+    "You moved the **Safari** window to the **Living-room TV**, so its sound moved to the TV.",
+    "**FaceTime** started, so the headset took over and music dropped to 30%.",
+    "**Samsung (lower)** lost its sound. Sound Doctor repaired it in 3 seconds.",
+    "**Desk speakers** dropped out, so sound moved to the Mac Studio speaker until they returned."
+  ]
+}

@@ -1,0 +1,119 @@
+* { box-sizing: border-box }
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: #080e19;
+  color: #f5f9ff;
+  --rule: #a9c2f329;
+  --quiet: #bccae0;
+  --mint: #75eee0;
+}
+body, h1, h2, h3, p { margin: 0 }
+a { color: var(--mint); text-underline-offset: 4px }
+a:hover { color: #fff }
+a:focus-visible { outline: 3px solid #ffdf79; outline-offset: 6px; border-radius: 4px }
+img { display: block; max-width: 100%; height: auto }
+.hero {
+  background: radial-gradient(ellipse at 92% 15%, #3b365d99, transparent 53%),
+    radial-gradient(ellipse at 76% 95%, #004f5080, transparent 44%),
+    radial-gradient(ellipse at 8% 32%, #162943a8, transparent 50%), #090f1d;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.hero::before {
+  content: ""; position: absolute; inset: -25% -10%; z-index: -1; pointer-events: none;
+  background: repeating-radial-gradient(circle at 71% 54%, transparent 0 39px, #91bfff26 39.7px 40px, transparent 40.8px 66px);
+  mask-image: linear-gradient(95deg, transparent 20%, #000 65%, #000 100%);
+}
+.inside, .guide, footer { width: min(90%, 1360px); margin-inline: auto }
+header, .details, .name, .creator, .eyebrow, .actions, .lead, footer { display: flex; align-items: center }
+header, .lead { justify-content: space-between }
+header { padding-top: clamp(22px, 2.5vw, 46px) }
+.name { gap: 12px; font-size: clamp(25px, 2.65vw, 42px); font-weight: 675; letter-spacing: -.045em }
+.name img { width: clamp(54px, 5.2vw, 82px); margin-left: -7px }
+.creator { gap: 13px; color: #f6fbff; font-size: clamp(15px, 1.47vw, 23px); font-weight: 630; letter-spacing: -.02em; text-decoration: none }
+.creator img { width: clamp(42px, 4vw, 65px) }
+.creator small { display: block; color: var(--quiet); font-weight: 450; margin-bottom: 2px; letter-spacing: normal; font-size: .76em }
+.lead { padding: clamp(46px, 5vw, 86px) 0; gap: 2.5% }
+.copy { width: 40% }
+.eyebrow { gap: 12px; font-size: clamp(.8rem, 1.04vw, 1.08rem); font-weight: 660; text-transform: uppercase; color: var(--mint); letter-spacing: .126em }
+.meter { display: flex; gap: 3px; align-items: center; height: 24px }
+.meter i { width: 3px; height: 7px; border-radius: 8px; background: currentColor }
+.meter i:nth-child(2) { height: 14px }
+.meter i:nth-child(3) { height: 22px }
+.meter i:nth-child(4) { height: 11px }
+h1 { font-size: min(5.55vw, 84px); font-weight: 690; line-height: 1.045; letter-spacing: -.06em; margin: .34em 0 .33em -.045em }
+em { font-style: normal; color: var(--mint) }
+@supports (background-clip: text) {
+  em { background: linear-gradient(97deg, #6af3dc 8%, #75c7ff 60%, #b3acff); background-clip: text; color: transparent }
+}
+.copy p { max-width: 20em; color: #c4d1e4; font-size: clamp(17px, 1.72vw, 26px); line-height: 1.48; letter-spacing: -.015em }
+.actions { flex-wrap: wrap; gap: 12px 22px; margin-top: 30px; font-size: clamp(14px, 1.24vw, 19px); font-weight: 650 }
+.actions a, .studio { text-decoration: none }
+.actions span { padding-left: 4px }
+.primary { display: inline-block; color: #062529; background-color: var(--mint); padding: 13px 20px; border-radius: 12px }
+.primary:hover { background-color: #b1fff7; color: #061e23 }
+.studio {
+  display: block; width: 57.5%; padding: 1px; border-radius: 17px;
+  box-shadow: 0 32px 56px #01081175, 0 4px 12px #0003;
+  background: linear-gradient(120deg, #92eaffab, #8894ff47 60%, #44dbca73);
+}
+.studio img { border-radius: 16px }
+.details { border-top: 1px solid var(--rule); padding: 25px 0 32px; gap: 1.3em; font-weight: 540; letter-spacing: .01em; font-size: clamp(.92rem, 1.33vw, 1.3rem); color: #d6e0f0 }
+.details span:first-child { color: var(--mint) }
+.details span + span:not(.site)::before { content: "•"; color: #6791af; margin-right: 1.3em }
+.site { margin-left: auto; color: var(--quiet); font-weight: 440 }
+.guide { padding: clamp(56px, 7vw, 116px) 0 }
+.intro { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: start }
+h2 { font-size: clamp(2.1rem, 3.4vw, 3.4rem); line-height: 1.1; letter-spacing: -.045em; margin-bottom: 15px }
+.guide p, footer p { color: var(--quiet); line-height: 1.65; font-size: clamp(1rem, 1.27vw, 1.18rem); max-width: 55ch }
+.note { padding-left: 1.4em; border-left: 2px solid #ffca78 }
+.note strong { color: #ffdeaa }
+ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5%; padding: 0; list-style-type: none; margin: 60px 0 0; counter-reset: step }
+li { counter-increment: step; border-top: 1px solid var(--rule); padding-top: 28px }
+li::before { content: "0" counter(step); color: var(--mint); font-size: 14px; font-weight: 630; letter-spacing: .12em }
+h3 { font-size: clamp(1.28rem, 1.65vw, 1.55rem); letter-spacing: -.02em; margin: 9px 0 }
+footer { gap: 32px; padding: 42px 0 54px; border-top: 1px solid var(--rule) }
+footer img { min-width: 88px }
+footer p { margin: .3em 0 .75em }
+footer strong { font-size: 1.15rem }
+footer strong a { color: inherit; text-decoration: none }
+footer strong a:hover, .creator:hover { color: var(--mint) }
+/* The #cover view is also the static GitHub preview at 1280 by 640. */
+@media (min-width: 950px) {
+  #cover:target .actions { display: none }
+  #cover:target .inside { display: grid; height: max(50vw, 532px); grid-template-rows: auto 1fr auto }
+  #cover:target .lead { padding: 0 }
+}
+@media (max-width: 920px) {
+  .lead { flex-direction: column; align-items: start; gap: 36px }
+  .copy, .studio { width: 100% }
+  h1 { font-size: clamp(44px, 9vw, 74px) }
+  .copy p { font-size: 20px; max-width: 27em }
+  .site { display: none }
+  .intro, ol { grid-template-columns: auto; gap: 28px }
+  ol { margin-top: 38px }
+  li { padding-top: 24px }
+  .guide p { max-width: 68ch }
+}
+@media (max-width: 580px) {
+  .inside, .guide, footer { width: 88% }
+  .name { font-size: clamp(17px, 4.8vw, 24px); gap: 4px }
+  .name img { width: 40px; margin-left: -4px }
+  .creator { font-size: 12px; gap: 6px; line-height: 1.1 }
+  .creator span { max-width: 74px }
+  .creator img { width: 33px }
+  .creator small { font-size: 10px }
+  h1 { font-size: 11.2vw }
+  .eyebrow { font-size: 11px }
+  .copy p { font-size: 17px }
+  .actions { margin-top: 22px; gap: 20px; font-size: 14px }
+  .primary { padding: 12px 15px }
+  .lead { padding: 44px 0 32px; gap: 32px }
+  .studio, .studio img { border-radius: 10px }
+  .details { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; font-size: .88rem; padding: 21px 0 25px }
+  .details span:first-child { grid-column: span 2 }
+  .details span + span:not(.site)::before { content: none }
+  footer { flex-direction: column; align-items: start; gap: 20px }
+}
+@media (forced-colors: active) { em { color: CanvasText; background: none } }
