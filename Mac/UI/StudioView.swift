@@ -93,10 +93,8 @@ public struct StudioView: View {
                 }.buttonStyle(.plain)
             }
             Spacer()
-            HStack(spacing: 8) {
-                LogoMark(size: 16)
-                Text("Soundmap \(SoundmapUIInfo.version)").font(.system(size: 11.5, weight: .medium)).foregroundStyle(p.ink3)
-            }.padding(.horizontal, 12).padding(.bottom, 4)
+            CreatorCredit(showVersion: true)
+                .padding(.horizontal, 4).padding(.bottom, 2)
         }
         .padding(.horizontal, 12).padding(.vertical, 16)
     }

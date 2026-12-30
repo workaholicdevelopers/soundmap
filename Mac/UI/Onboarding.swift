@@ -69,6 +69,7 @@ public struct OnboardingView: View {
                 .font(.system(size: 12.5)).foregroundStyle(p.ink3).padding(.top, 8)
 
             HStack {
+                CreatorCredit()
                 Spacer()
                 Button("Start using Soundmap") { actions.finishOnboarding() }.buttonStyle(PrimaryButtonStyle()).keyboardShortcut(.defaultAction)
             }
